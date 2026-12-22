@@ -12,9 +12,10 @@
 | --- | --- | --- |
 | Windows 10 и 11 x64 | **[Скачать установщик EXE · 1,26 ГБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win10-11-x64.exe)** | Выберите папку и нажмите «Установить» |
 | Windows 10 и 11 x64 · архив | **[Скачать ZIP · 1,25 ГБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Windows.zip)** | Распакуйте архив целиком и откройте Windows → DeskDrift.exe |
+| Windows 7 SP1 x64 · Classic | **[Скачать установщик EXE · 181 МБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win7-x64.exe)** | Облегчённая версия для DirectX 11. Проверена на Windows 11 |
 | Android ARM64 | **[Скачать APK · 891 МБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Android-arm64.apk)** | Откройте скачанный APK. Все данные игры уже внутри |
 
-[Руководство игрока (PDF)](docs/DeskDrift-QuickStart-RU.pdf) · [Релиз](https://github.com/GamoffVad/DeskDrift/releases/tag/v0.5.2) · [SHA-256 для EXE](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win10-11-x64.exe.sha256) · [SHA-256 для ZIP и APK](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/SHA256SUMS.txt)
+[Основная игра (PDF)](docs/DeskDrift-QuickStart-RU.pdf) · [Руководство Classic (PDF)](docs/DeskDrift-Classic-RU.pdf) · [Релиз](https://github.com/GamoffVad/DeskDrift/releases/tag/v0.5.2) · [SHA-256 Classic](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win7-x64.exe.sha256) · [SHA-256 Windows 10 и 11](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win10-11-x64.exe.sha256) · [SHA-256 для ZIP и APK](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/SHA256SUMS.txt)
 
 Для Android нужен телефон с Android 9 или новее и поддержкой ASTC. Публичный APK устанавливается поверх версий 0.4.1, 0.5.0 и 0.5.1 с GitHub. На HONOR Magic 8 проверены обновление до 0.5.1 и заезд на «Большой студии». Кнопки 0.5.2 проверены в мобильном режиме движка на ПК. Для сетевого заезда на ПК и телефоне всем участникам нужна одна версия игры.
 
@@ -26,7 +27,21 @@
 
 Повторный запуск EXE восстанавливает файлы игры. Удалить игру можно в разделе «Приложения» в параметрах Windows. Установщик не подписан цифровым сертификатом. На рабочем компьютере соблюдайте правила установки ПО своей организации.
 
-## Как создать комнату в локальной сети
+## Desk Drift Classic для Windows 7 SP1 x64
+
+В Classic сохранены обе трассы, все 14 машин и гонки до пяти человек. Для старых ПК подготовлен отдельный клиент с упрощённой графикой на DirectX 11 без DLSS. Нужен видеодрайвер с уровнем функций 10.0 или выше. Устанавливать Unreal Engine отдельно не нужно.
+
+Установку, восстановление, удаление и запуск Classic проверили на Windows 11. Запуск на Windows 7 пока не проверяли. Оба установщика без цифровой подписи.
+
+![Гонка в Desk Drift Classic на Большой студии](screens/classic.png)
+
+**В локальной сети Classic** всем нужна версия Classic. На ПК ведущего откройте «Игра по сети» → «Открыть локальную сеть» → «Создать в своей сети». Гости выбирают комнату в списке или вводят адрес ведущего. Гости нажимают «Готов», ведущий нажимает «Старт». Для игры используется TCP 31780, для поиска комнат — UDP 31781.
+
+**Через интернет** игроки Classic, основной версии Windows и Android могут подключаться к общему серверу по коду комнаты. Используйте версию 0.5.2 на всех устройствах.
+
+[Управление и сетевые режимы Classic (PDF)](docs/DeskDrift-Classic-RU.pdf) · [Сведения о библиотеках Classic](docs/Classic-NOTICES.txt)
+
+## Локальная сеть в основной версии для Windows и Android
 
 1. На ПК ведущего выберите трассу. Откройте **«Войти по коду» → «Локальная сеть»**.
 2. Внизу слева нажмите **«Создать в своей сети»**. Это третья кнопка, рядом с «По коду». Под списком гонщиков появится адрес компьютера ведущего. Если показано несколько адресов, для переключения нажимайте «Ещё».
@@ -46,7 +61,7 @@
 - Новые звуки шин в заносе, разряда и землетрясения.
 - Игрушки, конусы и призы видны издалека. Дальние модели используют более простую геометрию, лёгкое размытие остаётся у окон.
 
-## Первый заезд
+## Первый заезд в основной версии
 
 - **Большая студия** открывается по умолчанию. Один длинный круг проходит по столу через девять книжных тоннелей.
 - **Мастерская** подходит для коротких гонок на три круга. В меню ПК нажмите **M**, чтобы сменить трассу.
@@ -55,7 +70,7 @@
 
 ![Выбор из четырнадцати машин](screens/garage.png)
 
-## Управление на ПК
+## Управление на ПК в основной версии
 
 | Действие | Клавиши |
 | --- | --- |

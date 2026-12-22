@@ -1,0 +1,21 @@
+DESK DRIFT    /    0.4.1
+Мастерская и Большая студия
+
+Проект собран в Unreal Engine.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+
+Графика
+Модели и материалы подготовлены в Blender. При создании синей машины использованы утверждённые виды и модель Meshy 7.5. В игре используется отдельная сетка с уровнями детализации.
+За окном показана HDRI-панорама «Joburg Central Sunset» от Dimitrios Savva и Greg Zaal, Poly Haven, CC0.
+https://polyhaven.com/a/sunset_jhbcentral
+Дым от шин и огонь взрыва подготовлены в Houdini Pyro. Стружка смоделирована в Blender.
+Исходные модели книг предоставлены автором проекта. У старых томов сохранены форма листов и сканы печатных страниц.
+Декорации и гараж включают 65 моделей из Evermotion Archmodels, том 96, и 13 машин из тома 98. Для игры подготовлены уровни детализации и материалы, у машин разделены колёса и кузов. Права на исходные модели принадлежат их владельцам.
+В версии для Windows используется NVIDIA DLSS Super Resolution. NVIDIA и DLSS принадлежат NVIDIA Corporation. Копия лицензии SDK находится в NVIDIA-RTX-SDK-LICENSE.txt.
+
+Звук
+Через Higgsfield созданы инструментальная тема Afterburn (ElevenLabs Music), взрыв мины и ещё 24 исходных звуковых эффекта (Mirelo). Из них собраны звуки разгона, шин, последних секунд до старта, столкновений, ракет, бонусов, сигнала, мастерской и меню.
+
+Инструкции по запуску и сетевой игре находятся в DeskDrift-QuickStart-RU.pdf.
+Другие уведомления см. в NOTICES.txt.

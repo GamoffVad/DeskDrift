@@ -6,9 +6,16 @@
 
 ![Старт пяти машин на Большой студии](screens/grid.png)
 
-## Загрузки
+## Скачать Desk Drift 0.4.1
 
-Сборки Windows и Android готовятся к публикации в [разделе Releases](https://github.com/GamoffVad/DeskDrift/releases). В этом репозитории размещаются готовые версии игры и руководство игрока.
+| Устройство | Прямая загрузка | Как запустить |
+| --- | --- | --- |
+| Windows x64 | **[Скачать ZIP · 1,25 ГБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.4.1/DeskDrift-0.4.1-Windows.zip)** | Распакуйте архив целиком и откройте Windows → DeskDrift.exe |
+| Android ARM64 | **[Скачать APK · 890 МБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.4.1/DeskDrift-0.4.1-Android-arm64.apk)** | Откройте скачанный APK. Все данные игры уже внутри |
+
+[Руководство игрока (PDF)](docs/DeskDrift-QuickStart-RU.pdf) · [Релиз](https://github.com/GamoffVad/DeskDrift/releases/tag/v0.4.1) · [SHA-256](https://github.com/GamoffVad/DeskDrift/releases/download/v0.4.1/SHA256SUMS.txt)
+
+Для Android нужен телефон с Android 9 или новее и поддержкой ASTC. Публичный APK устанавливается отдельно от локальной тестовой версии. Запуск на физическом телефоне пока не проверен.
 
 ## Первый заезд
 

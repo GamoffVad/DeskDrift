@@ -10,12 +10,21 @@
 
 | Устройство | Прямая загрузка | Как запустить |
 | --- | --- | --- |
-| Windows x64 | **[Скачать ZIP · 1,25 ГБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Windows.zip)** | Распакуйте архив целиком и откройте Windows → DeskDrift.exe |
+| Windows 10 и 11 x64 | **[Скачать установщик EXE · 1,26 ГБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win10-11-x64.exe)** | Выберите папку и нажмите «Установить» |
+| Windows 10 и 11 x64 · архив | **[Скачать ZIP · 1,25 ГБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Windows.zip)** | Распакуйте архив целиком и откройте Windows → DeskDrift.exe |
 | Android ARM64 | **[Скачать APK · 891 МБ](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Android-arm64.apk)** | Откройте скачанный APK. Все данные игры уже внутри |
 
-[Руководство игрока (PDF)](docs/DeskDrift-QuickStart-RU.pdf) · [Релиз](https://github.com/GamoffVad/DeskDrift/releases/tag/v0.5.2) · [SHA-256](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/SHA256SUMS.txt)
+[Руководство игрока (PDF)](docs/DeskDrift-QuickStart-RU.pdf) · [Релиз](https://github.com/GamoffVad/DeskDrift/releases/tag/v0.5.2) · [SHA-256 для EXE](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/DeskDrift-0.5.2-Setup-Win10-11-x64.exe.sha256) · [SHA-256 для ZIP и APK](https://github.com/GamoffVad/DeskDrift/releases/download/v0.5.2/SHA256SUMS.txt)
 
 Для Android нужен телефон с Android 9 или новее и поддержкой ASTC. Публичный APK устанавливается поверх версий 0.4.1, 0.5.0 и 0.5.1 с GitHub. На HONOR Magic 8 проверены обновление до 0.5.1 и заезд на «Большой студии». Кнопки 0.5.2 проверены в мобильном режиме движка на ПК. Для сетевого заезда на ПК и телефоне всем участникам нужна одна версия игры.
+
+## Установка на Windows 10 и 11
+
+Скачайте один файл EXE. Он содержит игру, библиотеки запуска и руководство на русском. Распаковывать ZIP отдельно не нужно. Для установки в папку по умолчанию освободите 3 ГБ на системном диске с учётом временных файлов.
+
+![Выбор папки и ярлыков в установщике Desk Drift](screens/setup.png)
+
+Повторный запуск EXE восстанавливает файлы игры. Удалить игру можно в разделе «Приложения» в параметрах Windows. Установщик не подписан цифровым сертификатом. На рабочем компьютере соблюдайте правила установки ПО своей организации.
 
 ## Как создать комнату в локальной сети
 
